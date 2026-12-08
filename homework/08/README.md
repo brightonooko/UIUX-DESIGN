@@ -6,7 +6,7 @@
 **Tagline:** “Don’t just track inventory. Predict it.”
 
 **Updated Figma prototype link:** https://www.figma.com/proto/lDc1fU58orANIpVBOfWMLX/StockPilot?node-id=0-1&t=6XRmiCoHswfCrAHm-1  
-**Figma mini UI guideline link / page:** ADD_LINK_OR_PAGE_NAME_HERE
+**Figma mini UI guideline link / page:** [Figma mini UI guideline link](https://www.figma.com/file/lDc1fU58orANIpVBOfWMLX/StockPilot?node-id=308-3784)
 
 ---
 

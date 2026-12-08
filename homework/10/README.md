@@ -74,34 +74,40 @@ Inventory management requires more than tracking raw quantities: store managers 
 - Deciding an appropriate order quantity.
 - Confirming that a purchase order was created successfully.
 
-**Evidence:** [ADD INTERVIEW QUOTE OR OBSERVATION FROM HOMEWORK 2.]
+**Evidence:** “I look at the shelf, then the back room. The number in the till helps, but I check it before I order.” (`P1`, `Note 1`, 14 Oct 2026) and “I need to know what is already on its way before I ask the buyer for more.” (`P3`, `Note 13`, 9 Nov 2026).
 
 ---
 
 ## Slide 3 – Research: what I learned from participants
 
-**Main claim:** Design decisions are grounded in how store managers review inventory and decide reorder quantities.
+**Main claim:** Design decisions are grounded in how retail inventory managers check stock, judge replenishment timing, and coordinate deliveries.
 
 **Show:**
-- Research method and participant count.
-- Two core insights (`Observation → Interpretation → Design consequence`).
-- One short anonymized quote or observation.
+- Three semi-structured interviews (`14 October – 9 November 2026`).
+- Three core insights (`Observation → Interpretation → Design consequence`).
+- Direct anonymized quotes (`Note 1`, `Note 4`, `Note 7`, `Note 10`, `Note 13`, `Note 16`).
 
-**Research method:** [INTERVIEW / QUESTIONNAIRE / OBSERVATION]
+**Research method:** Three 12–15 minute semi-structured interviews (13-min video on 14 October 2026; 12-min in-person on 26 October 2026; 15-min phone on 9 November 2026).
 
-**Participants:** [NUMBER AND RELEVANT EXPERIENCE; ANONYMIZED AS P1, P2, P3.]
+**Participants:** 3 retail inventory staff — `P1` (small home-goods store manager, 8 yrs retail / 5 yrs stock), `P2` (convenience-store assistant manager, 3 yrs retail inventory), `P3` (multi-store stock coordinator across 4 apparel stores, 6 yrs).
 
 ### Research insight 1 – Stock visibility
 
-- **Observation:** [ADD PARTICIPANT QUOTE OR OBSERVATION WITH NOTE ID.]
-- **Interpretation:** [EXPLAIN WHAT THIS SHOWS ABOUT CHECKING STOCK AND SPOTTING RISK.]
-- **Design consequence:** Show current stock quantity and explicit text status (`Healthy`, `Low`, `Critical`) prominently in `Inventory / Product Search` and `Product Details`.
+- **Observation:** Low-stock lists or POS figures are paired with physical verification (`Note 1`–`Note 3`, `Note 7`–`Note 9`).
+- **Interpretation:** A system stock number is a useful starting signal, while confidence in the order depends on whether on-shelf, back-room, and system quantities agree.
+- **Design consequence:** Show current stock quantity, location, last-updated timestamp, and explicit text status (`Healthy`, `Low`, `Critical`) prominently in `Inventory / Product Search` and `Product Details`.
 
 ### Research insight 2 – Replenishment decision
 
-- **Observation:** [ADD PARTICIPANT QUOTE OR OBSERVATION WITH NOTE ID.]
-- **Interpretation:** [EXPLAIN WHAT THIS SHOWS ABOUT DECIDING WHEN AND HOW MUCH TO REORDER.]
-- **Design consequence:** Present current stock, expected demand, safety stock, and supplier lead time together with a plain-language explanation on `Reorder Recommendation`.
+- **Observation:** Quantity choices account for sales or target level, supplier lead time, pack size, and incoming stock (`Note 4`–`Note 9`, `Note 13`–`Note 15`).
+- **Interpretation:** A reorder prompt alone is not enough; managers need to judge whether stock will last until the next delivery and whether the suggested quantity fits demand and ordering constraints.
+- **Design consequence:** Present `Current stock`, `Expected demand`, `Supplier lead time`, `Safety stock`, and open-order context together with a plain-language explanation and editable quantity on `Reorder Recommendation`.
+
+### Research insight 3 – Supplier lead time and roles
+
+- **Observation:** `P1` refers unusual purchases to an owner, `P2` works within a spending limit, and `P3` sends proposals to a buyer (`Note 4`–`Note 6`, `Note 14`–`Note 18`).
+- **Interpretation:** A replenishment workflow can pause at an approval boundary, while a supplier delay or short shipment (`Note 10`) can alter the plan after an order is proposed.
+- **Design consequence:** Provide itemized `Purchase Order` review (supplier, cost, total, expected delivery) and explicit `Purchase Order Created` confirmation (`PO #10484`).
 
 ---
 
@@ -111,27 +117,27 @@ Inventory management requires more than tracking raw quantities: store managers 
 
 **Show:**
 - Store Manager persona (`Alex`).
-- Single-task journey map highlighting where the main decision difficulty occurs.
+- Single-task journey map grounded in `P1`–`P3` evidence (`Note 1`–`Note 18`).
 
 ### Persona
 
 **Name / label:** Alex (Store Manager)
 
-- **Situation:** Reviews product inventory and decides whether products need replenishment before stock runs out.
-- **Goal:** Keep products available while avoiding unnecessary over-ordering.
-- **Knowledge:** Familiar with daily stock checking, supplier lead times, and purchase-order workflows.
-- **Constraint:** Decisions depend on accurate stock counts, expected demand, and supplier lead times.
-- **Risk:** A product runs out before replacement stock arrives.
+- **Situation:** Reviews fast-moving and low-stock products across floor and back room using POS/low-stock lists as a starting cue (`Note 1`, `Note 7`).
+- **Goal:** Keep products available until the next supplier delivery while avoiding unnecessary over-ordering (`Note 4`, `Note 13`).
+- **Knowledge:** Experienced with daily shelf checks, supplier lead times, case/pack sizes, open orders, and approval limits (`Note 5`, `Note 8`, `Note 14`).
+- **Constraint:** System counts can lag physical stock or partial deliveries; unusual orders need owner/buyer approval (`Note 4`, `Note 10`, `Note 15`).
+- **Risk:** Ordering late during supplier lead time causes stockouts, while overlooking inbound orders causes overstock.
 
 ### Journey
 
 | Step | User action | Difficulty / evidence | Opportunity |
 |---|---|---|---|
-| 1. Find product | Searches or browses `Inventory / Product Search` | [ADD EVIDENCE] | Make product name, SKU, and status easy to scan |
-| 2. Review stock | Checks stock, location, and supplier on `Product Details` | [ADD EVIDENCE] | Bring product, supplier, and stock context together |
-| 3. Understand risk | Evaluates demand, safety stock, and lead time on `Reorder Recommendation` | [ADD EVIDENCE] | Explain why attention is needed in plain language |
-| 4. Decide quantity | Reviews or adjusts the suggested order quantity | [ADD EVIDENCE] | Show calculation inputs and editable quantity control |
-| 5. Prepare order | Reviews and submits `Purchase Order`, verifies `Purchase Order Created` | [ADD EVIDENCE] | Provide field validation, itemized total, and PO reference |
+| 1. Find product | Searches or browses `Inventory / Product Search` | POS counts and low-stock alerts only prompt where to look (`Note 1`, `Note 7`) | Make product name, SKU, and status easy to scan |
+| 2. Review stock | Checks stock, location, and supplier on `Product Details` | Must verify physical vs recorded stock and open orders (`Note 10`, `Note 13`) | Show stock, location, timestamp, and supplier together |
+| 3. Understand risk | Evaluates demand, safety stock, and lead time on `Reorder Recommendation` | Unexplained prompts fail when lead time or delays matter (`Note 4`, `Note 16`) | Explain why attention is needed in plain language |
+| 4. Decide quantity | Reviews or adjusts the suggested order quantity | Adjusts manually for case pack, demand, and approval limits (`Note 5`, `Note 8`) | Show calculation inputs and editable quantity control |
+| 5. Prepare order | Reviews and submits `Purchase Order`, verifies `Purchase Order Created` | Partial deliveries and delays create follow-up work (`Note 10`, `Note 16`) | Provide validation, itemized total, and PO reference |
 
 ---
 
@@ -159,7 +165,7 @@ Inventory management requires more than tracking raw quantities: store managers 
 
 `Inventory / Product Search → Product Details → Reorder Recommendation → Purchase Order → Purchase Order Created`
 
-**Why this direction:** [CONNECT TO RESEARCH INSIGHTS, PROJECT CONSTRAINTS, AND 2×2 PRIORITIZATION.]
+**Why this direction:** Directly addresses Homework 2 Insights 1–3 (`P1`–`P3`): managers verify POS cues physically (`Note 1`, `Note 7`), weigh demand against lead time and inbound orders (`Note 4`, `Note 13`), and review/adjust quantities before owner or buyer sign-off (`Note 5`, `Note 15`). Selected via Homework 4's High Impact / High Feasibility quadrant while keeping unrelated analytics and accounting out of scope.
 
 ---
 
@@ -173,19 +179,19 @@ Inventory management requires more than tracking raw quantities: store managers 
 
 **Design decision:** Pair product name, SKU (`WH-204`), stock quantity (`24 units`), and text status (`Critical`) across `Inventory / Product Search` and `Product Details`.
 
-**Reason:** [ADD SUPPORTING RESEARCH OR USABILITY FINDING.]
+**Reason:** `P1` and `P2` (`Note 1`, `Note 7`) use system counts and low-stock lists as starting cues, requiring clear status and location/freshness context before acting.
 
 ### Decision 2 – Explain the recommendation transparently
 
 **Design decision:** Present `Current stock` (`24 units`), `Expected demand` (`38 units`), `Supplier lead time` (`5 days`), and `Safety stock` (`20 units`) alongside the editable suggested order quantity (`60 units`) on `Reorder Recommendation`.
 
-**Reason:** [ADD SUPPORTING RESEARCH OR USABILITY FINDING.]
+**Reason:** `P1`–`P3` (`Note 4`, `Note 5`, `Note 8`, `Note 13`) evaluate supplier lead time, pack sizes, demand, and inbound stock together and do not trust unexplained numbers.
 
 ### Decision 3 – Make purchase-order review and confirmation unmistakable
 
 **Design decision:** Display supplier (`TechSupply Ltd.`), quantity (`60 units`), unit cost (`€42`), total (`€2,520`), field-level validation, and `Purchase Order Created` confirmation (`PO #10484`).
 
-**Reason:** [ADD SUPPORTING RESEARCH OR USABILITY FINDING.]
+**Reason:** `P1`–`P3` (`Note 5`, `Note 10`, `Note 16`, `Note 18`) handle partial deliveries, delivery slips, and owner/buyer approval steps that require clear totals and traceable order confirmation.
 
 ### Mini Design System highlights
 
@@ -287,12 +293,12 @@ Run a follow-up comprehension test with at least three new relevant participants
 
 ### What is my strongest evidence?
 
-[NAME THE STRONGEST OBSERVATION, QUOTE, OR TEST RESULT AND WHY IT MATTERED.]
+Three semi-structured interviews with retail inventory managers and coordinators (`P1` on 14 Oct 2026, `P2` on 26 Oct 2026, `P3` on 9 Nov 2026; `Note 1`–`Note 18`) consistently showed that digital stock figures serve only as a starting cue (`Note 1`, `Note 7`) and replenishment decisions require lead time, inbound stock, pack size, and approval context (`Note 4`, `Note 13`).
 
 ### What would I examine further?
 
-[NAME ONE SPECIFIC QUESTION ON THE RECOMMENDATION INPUTS OR REPLENISHMENT WORKFLOW.]
+How StockPilot should present open purchase orders in transit, supplier case-pack constraints, and owner or buyer approval limits alongside `Expected demand` and `Safety stock` on `Reorder Recommendation`, so managers can immediately tell whether to submit an order (`60 units`) directly or route it for approval (`Note 5`, `Note 8`, `Note 13`, `Note 15`).
 
 ### What did I learn?
 
-[WRITE TWO OR THREE SENTENCES ABOUT HOW RESEARCH OR USABILITY TESTING SHAPED YOUR DESIGN DECISIONS, WITH A CONCRETE EXAMPLE.]
+Interviewing three retail inventory staff (`P1`–`P3`) showed me that managers treat a system count or low-stock alert as only a starting cue and will not trust an unexplained reorder number without checking supplier lead time, inbound stock, and approval rules (`Note 1`, `Note 4`, `Note 13`). That finding reshaped `Reorder Recommendation` from a single suggested figure into a transparent decision breakdown displaying `Current stock` (`24 units`), `Expected demand` (`38 units`), `Supplier lead time` (`5 days`), and `Safety stock` (`20 units`) alongside an editable order quantity (`60 units`). It also reinforced keeping the flow focused around the manager’s five-screen task from `Inventory / Product Search` to `Purchase Order Created`, with explicit text status labels (`Healthy`, `Low`, `Critical`) and clear error recovery.

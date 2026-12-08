@@ -7,8 +7,7 @@
 -   **Project:** StockPilot -- Intelligent Inventory Management
 -   **Chosen task:** Review a product's stock risk and decide whether
     and how much to reorder.
--   **Figma file:** [Add shareable Figma link
-    here](ADD_YOUR_FIGMA_LINK_HERE)
+-   **Figma file:** [Figma link](https://www.figma.com/proto/lDc1fU58orANIpVBOfWMLX/StockPilot?node-id=0-1&t=6XRmiCoHswfCrAHm-1)
 
 > **Purpose of this document:** Wireframe specification and annotation
 > guide for the Figma file linked above, covering low-fidelity frames,

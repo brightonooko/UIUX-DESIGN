@@ -8,7 +8,7 @@
 
 ## FigJam board
 
--   **Shareable FigJam board link:** [Add FigJam board link here](ADD_YOUR_FIGJAM_LINK_HERE)
+-   **Shareable FigJam board link:** [FigJam board link]
 
 ------------------------------------------------------------------------
 

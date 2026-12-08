@@ -6,8 +6,7 @@
 -   **Neptun ID:** J2ADF0
 -   **Project:** StockPilot -- Intelligent Inventory Management
 -   **Tagline:** "Don't just track inventory. Predict it."
--   **FigJam / Figma board:** [Add shareable board link
-    here](ADD_YOUR_BOARD_LINK_HERE)
+-   **FigJam / Figma board:** [FigJam board link]
 
 ------------------------------------------------------------------------
 
@@ -59,10 +58,13 @@ excess inventory holding costs.
 
 ## Constraints
 
--   The decision depends on reliable current stock information.
--   Demand estimates and supplier lead times can vary by supplier and
-    season.
--   Safety-stock and reorder rules differ by product or business.
+-   The decision depends on reliable current stock information (with
+    clear update timestamps and visibility into stock already on order,
+    per Homework 2 `P1`–`P3`).
+-   Demand estimates, supplier pack sizes, and supplier lead times can
+    vary by supplier and season.
+-   Safety-stock, target-level, and purchase-approval rules differ by
+    product or business.
 -   The interface must make its recommendation understandable rather
     than presenting an unexplained number.
 
@@ -290,12 +292,14 @@ decision and implementation feasibility.
 ### Why these placements?
 
 -   The stock coverage indicator, reorder-point alert, suggested
-    quantity and explanation directly support the central decision and
-    are prioritized in the design flow.
+    quantity and explanation directly support the central decision
+    identified in Homework 2 (`P1`–`P3`) and are prioritized in the
+    design flow.
 -   A stock timeline and scenario comparison provide additional
     analytical detail, with higher data and interaction complexity.
--   A checklist, editable quantity and data freshness indicator are
-    straightforward additions that support confidence in the inputs.
+-   A checklist, editable quantity (`Note 5`, `Note 8`) and data
+    freshness indicator (`Note 1`, `Note 7`) directly address user trust
+    in system counts and pack-size adjustments.
 -   A separate risk-list view would duplicate the Inventory list and is
     therefore consolidated into one searchable Inventory view.
 
@@ -364,18 +368,36 @@ its source.
 
 ## Research evidence from Homework 2
 
-Add participant evidence from Homework 2 below:
+Participant evidence collected from the three semi-structured interviews
+(`14 October 2026`, `26 October 2026`, `9 November 2026`):
 
-  --------------------------------------------------------------------------------
+  -------------------------------------------------------------------------------------
   Evidence ID    Quote or observation     Participant code    Interpretation      Related
                                                                                   problem / HMW
   -------------- ------------------------ ------------------- ------------------- --------------
-  E1             \[Add anonymized quote   \[P1\]              \[Interpretation\]  \[Add link\]
-                 or observation\]                                                 
+  E1 (`Note 1`,  “I look at the shelf,    P1, P2              System counts and   HMW 1 / HMW 4
+  `Note 7`)      then the back room. The                      low-stock alerts    
+                 number in the till                           act as cues, but    
+                 helps, but I check it                        confidence requires 
+                 before I order.” / “The                      clear stock         
+                 low-stock list tells me                      freshness and       
+                 where to look. I still                       physical/location   
+                 check the shelf before I                     context.            
+                 send the order.”                                                 
 
-  E2             \[Add anonymized quote   \[P1/P2\]           \[Interpretation\]  \[Add link\]
-                 or observation\]                                                 
+  E2 (`Note 4`,  “If it will not arrive   P1, P3              Reorder timing and  HMW 1 / HMW 2 /
+  `Note 13`)     before we run out, I ask                     order quantity      HMW 3
+                 the owner if we should                       depend on combining 
+                 find another option.” /                      lead time, open     
+                 “I need to know what is                      orders in transit,  
+                 already on its way                           and approval        
+                 before I ask the buyer                       boundaries.         
+                 for more.”                                                       
 
-  E3             \[Add anonymized quote   \[P1/P2\]           \[Interpretation\]  \[Add link\]
-                 or observation\]                                                 
-  --------------------------------------------------------------------------------
+  E3 (`Note 8`,  Adjusts order toward a   P2, P3              Managers need       HMW 3 / HMW 4
+  `Note 10`,     target level using case                      editable quantities 
+  `Note 16`)     pack and recent demand;                      and clear delivery  
+                 verifies short shipments                     / PO confirmation   
+                 and updates allocations                      details when        
+                 if delivery slips.                           shipments vary.     
+  -------------------------------------------------------------------------------------

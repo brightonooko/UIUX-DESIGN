@@ -2,7 +2,7 @@
 name: Brighton Onyango Ooko
 neptun: J2ADF0
 ---
-This repository tracks homework, the individual project (**StockPilot – Intelligent Inventory Management**), and presentations in one place. This is where the instructor will find verifiable results and submitted versions, and where project progression can be reviewed across the semester.
+This repository tracks homework, the individual project (**StockPilot – Intelligent Inventory Management**), and presentations in one place. 
 
 ## Repository Structure
 

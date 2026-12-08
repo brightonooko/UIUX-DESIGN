@@ -7,8 +7,7 @@
 -   **Project:** StockPilot -- Intelligent Inventory Management
 -   **Chosen solution direction:** An explainable replenishment decision
     flow
--   **FigJam / Figma board:** [Add shareable board link
-    here](ADD_YOUR_BOARD_LINK_HERE)
+-   **FigJam / Figma board:** [FigJam board link]
 
 ------------------------------------------------------------------------
 
@@ -123,6 +122,13 @@ complete the main task, ordered by importance.
   Supporting**      and error         correct missing   
                     messages          or invalid order  
                                       information.      
+
+  **2 --            Open orders /     Prevents          Product Details /
+  Supporting**      inbound stock     duplicate orders  Smart
+                    and pack size     when stock is on  Recommendation
+                                      the way (Homework 
+                                      2 `Note 8`,       
+                                      `Note 13`).       
   -----------------------------------------------------------------------
 
 **Data note:** The recommendation is displayed when the required inputs

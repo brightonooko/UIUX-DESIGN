@@ -10,7 +10,7 @@
 
 ## FigJam / Figma board
 
--   **Shareable board link:** [Add FigJam or Figma link here](ADD_YOUR_BOARD_LINK_HERE)
+-   **Shareable board link:** [FigJam board link]
 -   **Competitor examined:** Zoho Inventory
 -   **Official website:** https://www.zoho.com/inventory/
 
