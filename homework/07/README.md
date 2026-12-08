@@ -77,7 +77,7 @@ At least one exceptional state must be reachable through a working prototype con
 - Provide a recovery action such as “Clear search” or “Back to inventory.”
 - Connect the recovery action back to the Inventory search screen.
 
-**Alternative exceptional state:** data unavailable/outdated. Reachable from Product Details or Reorder Recommendation with a clear retry or return path.
+**Second exceptional state:** data unavailable / outdated. Reachable from Product Details or Reorder Recommendation with a clear retry or return path.
 
 ---
 

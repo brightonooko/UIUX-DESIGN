@@ -291,19 +291,6 @@ revealed by the usability and accessibility audit.
     persona's task.\]
 -   **Updated persona statement:** \[Write the revised statement.\]
 
-### Update format
-
-> The persona now includes a need to verify order details before
-> submission, because Finding 5 showed \[observed issue\]. This matters
-> because an incorrect quantity or total could affect the replenishment
-> task.
-
-If the audit reveals no new need or risk, write:
-
-> No persona update was made. The audit did not provide sufficient new
-> evidence to change the task-related needs or risks identified in
-> Homework 2.
-
 ------------------------------------------------------------------------
 
 # 7. Three usability and accessibility risks in StockPilot

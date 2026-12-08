@@ -48,8 +48,6 @@ Keep each slide focused on one main claim. Use a screenshot, diagram, quote, or 
 
 Inventory management requires more than tracking raw quantities: store managers must decide whether current stock will cover demand until the next supplier delivery and choose an accurate reorder quantity.
 
-**Reason for choosing the topic:** [ADD CONTEXT FROM THE PROJECT BRIEF OR PERSONAL MOTIVATION.]
-
 ---
 
 ## Slide 2 – The problem: stock information does not automatically make the decision clear

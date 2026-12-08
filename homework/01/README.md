@@ -48,8 +48,7 @@ coordinating replenishment.
 **Other affected stakeholders:** - Warehouse workers who receive, move
 and record stock. - Business owners who want to manage inventory costs
 and product availability. - Suppliers who receive and fulfil
-replenishment orders. - Accountants who need accurate inventory records
-and valuation.
+replenishment orders.
 
 ### In what situation does it occur?
 

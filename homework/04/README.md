@@ -38,7 +38,7 @@ solve every inventory-management problem at once.
 and deciding whether replenishment is needed.
 
 Other stakeholders in the product context include warehouse workers,
-business owners, suppliers and accountants.
+business owners, and suppliers.
 
 ## Primary task
 
@@ -80,9 +80,6 @@ Whether the participant correctly identifies the stock risk. - Whether
 the participant can explain the recommendation using the information
 shown.
 
-**Product outcome metric:** Measure stockout frequency and excess stock
-or inventory holding cost against baseline levels.
-
 ## Exclusions
 
 The primary replenishment flow excludes: - Full accounting or financial
@@ -122,11 +119,6 @@ defined here.
                     and delivery      orders and realistic lead-time and
                     information       delivery             order information
                                       expectations         
-
-  **Accountant**    Uses inventory    Accurate quantities, Consult about
-                    and purchase      costs and traceable  later integration
-                    information for   orders               and records
-                    financial records                      
 
   **StockPilot      Defines and tests Usable,              Synthesize
   product/design    the solution      understandable and   evidence,
@@ -218,7 +210,7 @@ replenishment decision flow.
                                                  lead time.        
 
   6              HMW 3          Suggested order  Calculate a       In StockPilot design
-                                quantity         proposed quantity (Smart
+                                quantity         proposed quantity (Reorder
                                                  using demand,     Recommendation)
                                                  safety-stock and  
                                                  target-stock      
@@ -232,7 +224,7 @@ replenishment decision flow.
                                                  purchase order.   
 
   8              HMW 4          Recommendation   Show why the      In StockPilot design
-                                explanation      product is at     (Smart
+                                explanation      product is at     (Reorder
                                                  risk and which    Recommendation)
                                                  inputs            
                                                  contributed to    
@@ -273,19 +265,19 @@ decision and implementation feasibility.
   **Higher impact**       **Prioritize for the    **Explore later:** (3)
                           next prototype:** (1)   Stock timeline; (10)
                           Stock coverage          Scenario comparison.
-                          indicator; (2)          
+                          indicator; (4)          
                           Reorder-point alert;    
                           (6) Suggested order     
                           quantity; (8)           
                           Recommendation          
                           explanation.            
 
-  **Lower impact**        **Consider if time      **Defer:** (2) Separate
-                          allows:** (5)           risk-list view if it
-                          Replenishment           duplicates the
-                          checklist; (7) Editable Inventory list or adds
-                          order quantity; (9)     little to the single
-                          Data freshness          product decision.
+  **Lower impact**        **Consider if time      **Defer:** Separate
+                          allows:** (5)           multi-product risk view
+                          Replenishment           since it duplicates the
+                          checklist; (7) Editable Inventory list.
+                          order quantity; (9)     
+                          Data freshness          
                           indicator.              
   -----------------------------------------------------------------------
 
@@ -300,8 +292,8 @@ decision and implementation feasibility.
 -   A checklist, editable quantity (`Note 5`, `Note 8`) and data
     freshness indicator (`Note 1`, `Note 7`) directly address user trust
     in system counts and pack-size adjustments.
--   A separate risk-list view would duplicate the Inventory list and is
-    therefore consolidated into one searchable Inventory view.
+-   A separate risk-list view duplicates the Inventory list (`Idea 2`)
+    and is consolidated into the searchable Inventory view.
 
 ------------------------------------------------------------------------
 

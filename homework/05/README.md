@@ -54,27 +54,27 @@ complete the main task, ordered by importance.
   Essential**       stock             many units are    
                                       available now.    
 
-  **1 --            Expected demand   Helps estimate    Smart
+  **1 --            Expected demand   Helps estimate    Reorder
   Essential**       during supplier   whether current   Recommendation
                     lead time         stock will last   
                                       until delivery.   
 
   **1 --            Supplier lead     Establishes how   Product Details /
-  Essential**       time / expected   long the manager  Smart
+  Essential**       time / expected   long the manager  Reorder
                     delivery          must cover        Recommendation
                                       demand.           
 
-  **1 --            Safety stock or   Shows the stock   Smart
+  **1 --            Safety stock or   Shows the stock   Reorder
   Essential**       reorder threshold buffer or         Recommendation
                                       business rule     
                                       used in the       
                                       decision.         
 
   **1 --            Risk status and   Explains why the  Product Details /
-  Essential**       explanation       product may need  Smart
+  Essential**       explanation       product may need  Reorder
                                       attention.        Recommendation
 
-  **1 --            Suggested order   Helps the manager Smart
+  **1 --            Suggested order   Helps the manager Reorder
   Essential**       quantity and      decide how much   Recommendation
                     calculation       to order and      
                     explanation       assess the        
@@ -108,11 +108,11 @@ complete the main task, ordered by importance.
                                       item.             
 
   **2 --            Last updated time Helps the manager Product Details /
-  Supporting**      for stock data    judge whether the Smart
+  Supporting**      for stock data    judge whether the Reorder
                                       information is    Recommendation
                                       current.          
 
-  **2 --            Ability to adjust Allows the        Smart
+  **2 --            Ability to adjust Allows the        Reorder
   Supporting**      suggested         manager to use    Recommendation /
                     quantity          their judgement   Purchase Order
                                       before creating   
@@ -124,7 +124,7 @@ complete the main task, ordered by importance.
                                       information.      
 
   **2 --            Open orders /     Prevents          Product Details /
-  Supporting**      inbound stock     duplicate orders  Smart
+  Supporting**      inbound stock     duplicate orders  Reorder
                     and pack size     when stock is on  Recommendation
                                       the way (Homework 
                                       2 `Note 8`,       

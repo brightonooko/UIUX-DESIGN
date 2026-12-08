@@ -7,5 +7,5 @@ This repository tracks homework, the individual project (**StockPilot – Intell
 ## Repository Structure
 
 - [homework/](homework/) — Weekly UI/UX homework deliverables (`01`–`10`)
-- [presentation/](presentation/) — PowerMD (`PWMD`) project presentation ([10-01](presentation/10-01/README.md))
-- [project/](project/README.md) — StockPilot project overview, timeline, and [docs/](project/docs/)
+- [presentation/](presentation/) — PowerMD (`PWMD`) project presentation ([presentation.md](presentation/10-01/presentation.md))
+- [project/](project/README.md) — StockPilot project overview and timeline

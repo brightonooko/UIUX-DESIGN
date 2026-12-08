@@ -258,8 +258,6 @@ These ratios apply only to the exact pairs listed. Check all actual states, incl
 | Focus indicator | [HEX] | [HEX] | [RATIO] | [PASS / CHANGE] |
 | Status label | [HEX] | [HEX] | [RATIO] | [PASS / CHANGE] |
 
-**Dark mode:** Optional. If implemented, create a separate variable mode and verify the contrast of every used pair.
-
 ### 5.3 Text styles
 
 Use a small set of text styles, with one sans-serif family (for example, Inter) throughout.
@@ -323,7 +321,7 @@ Create a reusable input component with properties:
 - `State = Default | Focus | Error | Disabled`
 
 Required examples:
-- Default: neutral border, persistent label, optional hint.
+- Default: neutral border, persistent label, hint where helpful.
 - Focus: clearly visible focus indicator.
 - Error: error text next to the relevant field, not just a red border.
 - Disabled: clearly unavailable, with readable label and value where relevant.
@@ -346,7 +344,7 @@ Create only the status types used in StockPilot:
 Each status should have:
 - Text label
 - Semantic color treatment
-- Optional icon if it improves recognition
+- Supporting icon when it improves recognition
 - Consistent padding and typography
 
 Do not make the color or icon the only source of meaning.
@@ -386,8 +384,6 @@ Include only controls that occur in the StockPilot replenishment screens:
 
 ## 7. Selected screen prepared for developer handoff
 
-<badge color="info">Suggested handoff screen</badge>
-
 **Screen:** `Reorder Recommendation - Desktop`
 
 This is the most important decision screen in the main StockPilot task because the manager must understand the risk and decide whether to continue to a purchase order.
@@ -412,9 +408,7 @@ Prepare the selected screen or its component states for:
 | State | Expected behavior |
 |---|---|
 | Default | Shows product data and recommendation. |
-| Loading (if represented) | Indicates that data is being retrieved; do not show stale values as current without a label. |
 | Data unavailable / outdated | Explains what is missing or outdated and provides a retry or return path. |
-| No replenishment needed (if supported) | Explains why no order is recommended and does not present a misleading create-order action. |
 | Action focus | Keyboard focus is clearly visible on interactive controls. |
 | Disabled primary action | Explains why the action cannot be used, where the reason is not obvious. |
 

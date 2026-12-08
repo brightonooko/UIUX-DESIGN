@@ -9,10 +9,6 @@
     and how much to reorder.
 -   **Figma file:** [Figma link](https://www.figma.com/proto/lDc1fU58orANIpVBOfWMLX/StockPilot?node-id=0-1&t=6XRmiCoHswfCrAHm-1)
 
-> **Purpose of this document:** Wireframe specification and annotation
-> guide for the Figma file linked above, covering low-fidelity frames,
-> Auto Layout rules, prototype connections, and mobile/desktop layouts.
-
 ------------------------------------------------------------------------
 
 # 1. Scope and design goal
@@ -109,10 +105,10 @@ Relevant stock information 6. Main action: Review Reorder Recommendation
 
 **Annotations for Figma:** - Keep product identity visible near the
 top. - Current stock should be visually prominent in the hierarchy, but
-do not use final color styling. - Show the source or last-updated time
-for stock data if available. - Do not present an exact stockout
-prediction unless the underlying demand and lead-time data support it. -
-Secondary navigation such as back to Inventory should remain available.
+do not use final color styling. - Show the source and last-updated time
+for stock data. - Do not present an exact stockout prediction unless the
+underlying demand and lead-time data support it. - Secondary navigation
+such as back to Inventory should remain available.
 
 **Suggested low-fidelity layout:**
 
@@ -141,8 +137,6 @@ Secondary navigation such as back to Inventory should remain available.
 ## Screen 3 -- Reorder Recommendation (main decision screen)
 
 **Frame name:** `03_Reorder_Recommendation_Desktop`
-
-`<badge>`{=html} Main decision screen `</badge>`{=html}
 
 **User purpose:** Understand whether replenishment is needed, why it is
 needed and what quantity is suggested.

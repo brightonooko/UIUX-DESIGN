@@ -21,7 +21,3 @@ StockPilot helps store managers monitor product stock, identify stockout risks, 
 
 - [PROJECT](https://github.com/brightonooko/UIUX-DESIGN)
 - The board tracks the **Todo → In progress → Done** status of project tasks for instructor review.
-
-## Additional Documents
-
-- [StockPilot_Complete_UX_UI_Homework.docx](docs/StockPilot_Complete_UX_UI_Homework.docx) — Consolidated reference document containing exported StockPilot Figma screens.

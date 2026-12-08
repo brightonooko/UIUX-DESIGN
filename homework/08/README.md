@@ -104,7 +104,6 @@ Record partial completion separately. Do not count a participant as successful i
 | Hesitation points | Screen or control where the participant paused or appeared uncertain |
 | Recommendation comprehension | Correct / partly correct / incorrect explanation, with the participant’s reasoning |
 | Help required | No help / neutral repeat of task / direct guidance; record exactly what was said |
-| Confidence | Ask “How confident are you in the decision you made?” and record their own rating or words |
 
 Use the same tasks and instructions for all three participants so that their experiences can be compared.
 
@@ -303,22 +302,6 @@ Create Figma color variables using role-based names, not names such as “blue 1
 
 Use status colors together with text labels and, where useful, icons. Do not communicate “Healthy”, “Low stock”, or “Critical” using color alone. Ensure text on status backgrounds is checked as a pair across every component state.
 
-#### Dark mode (optional, if implemented)
-
-| Variable name | Suggested value | Use |
-|---|---|---|
-| `color/text/primary` | `#F8FAFC` | Main text |
-| `color/text/secondary` | `#CBD5E1` | Supporting text |
-| `color/surface/page` | `#0F172A` | Main background |
-| `color/surface/subtle` | `#1E293B` | Secondary panels |
-| `color/border/default` | `#64748B` | Boundaries and input outlines |
-| `color/action/primary` | `#93C5FD` | Primary action accent; use dark text on it |
-| `color/status/success` | `#86EFAC` | Success status |
-| `color/status/warning` | `#FCD34D` | Warning status |
-| `color/status/danger` | `#FCA5A5` | Critical status |
-
-Dark mode is optional. If included, create a separate Figma variable mode and verify contrast for the actual foreground/background pairs used by components.
-
 ### 10.2 Contrast check
 
 WCAG AA contrast requirements for normal text are **at least 4.5:1**. For large text (at least 18 pt regular or 14 pt bold), the minimum is **3:1**. Important component boundaries and visual information needed to identify controls should also have sufficient non-text contrast (generally 3:1 against adjacent colors).
@@ -332,7 +315,7 @@ The following ratios apply to the light-mode pairs:
 | `#FFFFFF` button text | `#1D4ED8` primary button | 6.70:1 | Pass |
 | `#667085` input border | `#FFFFFF` page | 4.97:1 | Pass for contrast; also inspect boundary clarity in context |
 
-Check every text/background pairing in Figma, including status labels, disabled controls, hover/focus states, tinted cards and dark mode. Use a contrast checker or Figma accessibility plugin and record the checked pairs below.
+Check every text/background pairing in Figma, including status labels, disabled controls, hover/focus states, and tinted cards. Use a contrast checker or Figma accessibility plugin and record the checked pairs below.
 
 **Contrast check record:**
 
